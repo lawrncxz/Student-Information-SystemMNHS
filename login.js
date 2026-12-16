@@ -18,7 +18,7 @@ loginForm.addEventListener("submit", function(event) {
     const username = document.getElementById("username").value;
     const password = document.getElementById("password").value;
 
-    if (username === "lawrencepogi" && password === "deguzman") {
+    if (username === "admin" && password === "12345") {
 
         sessionStorage.setItem("isLoggedIn", "true");
 
