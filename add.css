@@ -1,0 +1,433 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+.background {
+    min-height: 100vh;
+    width: 100%;
+    background-image: url("mnhs7.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 30px 15px;
+    position: relative;
+    gap: 25px;
+}
+
+
+.background::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(41, 39, 37, 0.079);
+}
+
+
+.student-container {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 1100px;
+    padding: 35px;
+    background: rgba(69, 65, 65, 0.499);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.25);
+    border-radius: 15px;
+    box-shadow: 0 8px 32px rgb(0, 0, 0);
+    color: white;
+}
+
+
+h1 {
+    font-size: 30px;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+    color: #88ff18;
+}
+.student-container p{
+    color: white;
+}
+
+.subtitle {
+    margin-bottom: 30px;
+    color: rgba(255,255,255,0.8);
+}
+
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.name-grid {
+    grid-template-columns: 1.2fr 1.2fr 1.2fr 0.6fr;
+}
+
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.form-group label {
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid rgba(255,255,255,0.5);
+    border-radius: 6px;
+    outline: none;
+    background: rgba(21, 20, 20, 0.44);
+    color: white;
+    font-size: 14px;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: rgba(255, 255, 255, 0.963);
+}
+
+
+.form-group select option {
+    color: black;
+    background: white;
+}
+
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: white;
+    background: rgba(255,255,255,0.3);
+}
+
+
+.radio-options {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    min-height: 45px;
+}
+
+.radio-options label {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin: 0;
+    font-weight: normal;
+}
+.radio-options input {
+    width: auto;
+}
+
+
+.full-width {
+    margin-bottom: 20px;
+}
+
+.button-group {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 25px;
+
+}
+
+.button-group button {
+    padding: 13px 25px;
+    width: 100%;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+
+.submit-btn {
+    background: #7ef311;
+    color: black;
+}
+
+.button-group button:hover {
+    background: green;
+    color: white;
+}
+
+.records-container {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 1100px;
+    padding: 35px;
+    background: rgba(69, 65, 65, 0.499);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.25);
+    border-radius: 15px;
+    box-shadow: 0 8px 32px rgb(0, 0, 0);
+    margin-top: 0px;
+    box-sizing: border-box;
+}
+
+.records-container h1 {
+    font-size: 30px;
+    text-align: center;
+    color: #88ff18;
+    margin-bottom: 25px;
+}
+
+.records-container .table-container {
+    width: 100%;
+    overflow-x: auto;
+ 
+}
+
+.records-container table {
+    width: 100%;
+    min-width: 1200px;
+    border-collapse: collapse;
+    background: rgba(255,255,255,0.9);
+    table-layout: auto;
+}
+
+.records-container th,
+.records-container td {
+    padding: 12px 10px;
+    height: 55px;
+    text-align: center;
+    border: 2px solid #000000;
+    vertical-align: middle;
+    box-sizing: border-box;
+    white-space: nowrap;
+    line-height: 1.2;
+}
+
+.records-container th {
+    background: #7ef311;
+    color: black;
+    font-size: 14px;
+    height: 55px;
+}
+
+.records-container td {
+    color: black;
+    height: 55px;
+}
+
+.records-container .delete-btn {
+    padding: 7px 12px;
+    border: none;
+    border-radius: 5px;
+    background: #ff0101;
+    color: white;
+    cursor: pointer;
+}
+
+.delete-btn{
+    background-color: #ff2339;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 5px;
+    cursor: pointer;
+   
+}
+.delete-btn:hover{
+  background: #af0707;
+  color: white;
+  
+}
+
+
+#emptyMessage {
+    text-align: center;
+    color: white;
+    margin-top: 20px;
+}
+
+.logout-btn {
+    position: absolute;
+    top: 20px;
+    right: 25px;
+    z-index: 9999;
+    padding: 10px 20px;
+    background: #ff3333;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    width: auto;
+    margin-right: 10px;
+}
+.logout-btn:hover {
+    background: #cc0000;
+}
+
+.loading-screen {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.75);
+    backdrop-filter: blur(5px);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    z-index: 9999;
+}
+
+.loading-screen.active {
+    display: flex;
+}
+
+.loader {
+    width: 55px;
+    height: 55px;
+    border: 5px solid rgba(255, 255, 255, 0.3);
+    border-top: 5px solid #ffffff;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+}
+
+.loading-text {
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    margin-top: 18px;
+    text-align: center;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@media (max-width: 600px) {
+    .loader {
+        width: 45px;
+        height: 45px;
+    }
+
+    .loading-text {
+        font-size: 15px;
+    }
+}
+
+@media screen and (max-width: 1024px) {
+    .logout-btn {
+        top: 15px;
+        right: 15px;
+        padding: 9px 17px;
+    }
+}
+@media screen and (max-width: 600px) {
+    .logout-btn {
+        top: 10px;
+        right: 10px;
+        padding: 8px 13px;
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 600px) {
+    .records-container {
+        padding: 18px 12px;
+    }
+
+    .records-container h1 {
+        font-size: 22px;
+    }
+}
+
+
+@media (max-width: 600px) {
+    .form-container,
+    .records-section {
+        padding: 15px;
+    }
+}
+
+@media (max-width: 600px) {
+    .form-container,
+    .records-section {
+        padding: 15px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .student-container {
+        padding: 25px 20px;
+    }
+
+    .form-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .name-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .background {
+        padding: 15px 10px;
+        background-attachment: scroll;
+    }
+
+    .student-container {
+        padding: 22px 16px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+
+    .form-grid,
+    .name-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .button-group {
+        flex-direction: column;
+    }
+
+    .button-group button {
+        width: 100%;
+    }
+
+    .radio-options {
+        gap: 30px;
+    }
+
+}

@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Student</title>
+    <link rel="stylesheet" href="add.css">
+</head>
+<body>
+
+    <div class="background">
+
+        <div class="student-container">
+        <button type="button" class="logout-btn" id="logoutBtn">Log Out</button>
+
+            <h1>ADD STUDENT</h1>
+            <p class="subtitle">Student Registration Form</p>
+
+            <form id="studentForm">
+
+               
+                <div class="form-grid name-grid">
+
+                    <div class="form-group">
+                        <label>First Name</label>
+                        <input type="text" name="firstName" placeholder="First Name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Middle Name</label>
+                        <input type="text" name="middleName" placeholder="Middle Name">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Last Name</label>
+                        <input type="text" name="lastName" placeholder="Last Name" required>
+                    </div>
+
+                    <div class="form-group">
+                    <label>Extension</label>
+                   <select name="extension" id="extension">
+        <option value="">None</option>
+        <option value="Jr.">Jr.</option>
+        <option value="Sr.">Sr.</option>
+        <option value="I">I</option>
+        <option value="II">II</option>
+        <option value="III">III</option>
+        <option value="IIII">IIII</option>
+        <option value="IV">IV</option>
+    </select>
+</div>
+
+                </div>
+
+         
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label>LRN</label>
+                        <input type="text" name="lrn" placeholder="Learner Reference Number" inputmode="numeric" maxlength="12" required>
+                    </div>
+
+                    <div class="form-group"  >
+                        <label>Grade Level</label>
+
+                        <select name="grade" id="grade" required>
+                            <option value="" >Select Grade</option>
+                            <option value="Grade 7">Grade 7</option>
+                            <option value="Grade 8">Grade 8</option>
+                            <option value="Grade 9">Grade 9</option>
+                            <option value="Grade 10">Grade 10</option>
+                            <option value="Grade 11">Grade 11</option>
+                            <option value="Grade 12">Grade 12</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Cluster</label>
+
+                        <select name="cluster" id="cluster" required>
+                            <option value="">Select Cluster</option>
+                            <option>Academic - SCIENCE,TECHNOLOGY,ENGINEERING ANG MATHEMATICS</option>
+                            <option>Academic - BUSINESS AND ENTREPRENEURSHIP</option>
+                            <option>Academic - ARTS,SOCIAL SCIENCE AND HUMANITIES</option>
+                            <option>Academic - SPORTS HEALTH AND WELLNESS</option>
+                            <option>TechPro - ICT SUPPORT AND COMPUTER PROGRAMMING TECHNOLOGIES</option>
+                            <option>TechPro - ICT.COMPUTER SYSTEM SERVICING</option>
+                            <option>TectPro - INDUSTRIAL TECHNOLOGIES</option>
+                            <option>TectPro - CONSTRUCTION BUILDING TECTNOLOGIES</option>
+                            <option>TechPro - AUTOMOTIVE AND SMALL ENGINE TECHNOLOGIES</option>
+                            <option>TechPro - HOSPITALITY AND TOURISM</option>
+                            <option>Techpro - CREATIVITY AND DESIGN TECHNOLOGIES</option>
+            
+
+
+                        </select>
+                    </div>
+
+                </div>
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                     <label>Section</label>
+                    <select name="section" id="section" required>
+                    <option value="">Select Section</option>
+    </select>
+</div>
+
+                    <div class="form-group gender-group">
+                        <label>Gender</label>
+
+                        <div class="radio-options">
+
+                            <label>
+                                <input type="radio" name="gender" value="Male" required>
+                                MALE
+                            </label>
+
+                            <label>
+                                <input type="radio" name="gender" value="Female">
+                                FEMALE
+                            </label>
+
+                        </div>
+                    </div>
+                </div>
+
+               
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label>Birthdate</label>
+                        <input type="date" id="birthdate" name="Birthdate" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Religion</label>
+                        <input type="text" name="religion" placeholder="Religion">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Parent / Guardian</label>
+                        <input type="text" name="parent" placeholder="Parent Name" required>
+                    </div>
+                </div>
+
+              
+                <div class="form-group full-width">
+                    <label>Address</label>
+                    <textarea name="address" placeholder="Complete Address" rows="2" required></textarea>
+                </div>
+
+              
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label>Contact Number</label>
+                        <input type="text" name="contact" placeholder="09XXXXXXXXX" inputmode="numeric" maxlength="11">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Type of Student</label>
+                        <select name="studentType" required>
+                            <option value="">Select Type</option>
+                            <option>Regular</option>
+                            <option>Special</option>
+                            <option>Transfere</option>
+                            <option>Balik Aral</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>School Last Attended</label>
+                        <input type="text" id="schoolLastAttended" name="schoolLastAttendant" placeholder="Previous School">
+                    </div>
+                </div>
+
+         
+                <div class="button-group">
+                    <button type="submit" class="submit-btn">
+                        ADD STUDENT
+                    </button>
+                </div>
+
+                <p id="successMessage"></p>
+
+            </form>
+        </div>
+
+
+<div class="records-container">
+
+    <h1>STUDENT RECORDS</h1>
+
+    <div class="table-container">
+        <table id="studentTable">
+
+            <thead>
+                <tr>
+                    <th></th>
+                    <th>LRN</th>
+                    <th>FULL NAME</th>
+                    <th>GRADE</th>
+                    <th>CLUSTER</th>
+                    <th>SECTION</th>
+                    <th>GENDER</th>
+                    <th>BIRTHDATE</th>
+                    <th>RELIGION</th>
+                    <th>PARENT / GUARDIAN</th>
+                    <th>ADDRESS</th>
+                    <th>CONTACT NUMBER</th>
+                    <th>TYPE OF STUDENT</th>
+                    <th>SCHOOL LAST ATTENDED</th>
+    
+                </tr>
+            </thead>
+
+            <tbody id="studentRecords">
+            </tbody>
+
+        </table>
+    
+
+    <p id="emptyMessage">No student records yet.</p>
+    </div>
+ </div>
+
+ <div class="loading-screen" id="loadingScreen">
+    <div class="loader"></div>
+    <p class="loading-text" id="loadingText">Please wait...</p>
+</div>
+
+    <script src="add.js"></script>
+
+</body>
+</html>

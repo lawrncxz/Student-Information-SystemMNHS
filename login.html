@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <div class="background">
+
+        <div class="login-container">
+            <h2>MANGALDAN NATIONAL HIGH SCHOOL</h2>
+            <h1>WELCOME!</h1>               
+
+            <form id="loginForm">
+
+                <div class="input-group">
+                    <p  for="username">USERNAME</p>
+                    <input type="text" id="username" placeholder="Enter your username" required >
+                </div>
+                
+                <div class="input-group">
+                    <p>PASSWORD</p>
+                <div class="password-wrapper">
+                <input type="password" id="password" placeholder="Enter your password" required>
+
+                 <button type="button" id="togglePassword" class="toggle-password">SHOW</button>
+               </div>
+             </div>
+
+                <button type="submit">LOGIN</button>
+
+                <p id="message"></p>
+
+            </form>
+        </div>
+    </div>
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loader"></div>
+        <p class="loading-text" id="loadingText">Please wait...</p>
+    </div>
+
+    <script src="login.js"></script>
+
+</body>
+</html>
